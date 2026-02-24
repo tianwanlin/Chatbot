@@ -1,0 +1,13 @@
+fastapi 
+uvicorn 
+langchain 
+llama-index 
+openai 
+langgraph 
+python-dotenv
+mcp
+asyncpg
+atlassian-python-api
+beautifulsoup4
+
+
